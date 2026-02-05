@@ -1,0 +1,119 @@
+* {
+    margin: 0px;
+
+}
+
+header {
+    height: 116px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #ABA5A5;
+    align-items: center;
+}
+
+.logo img {
+    width: 168px;
+    height: 45px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+a:hover {
+    color: red;
+}
+
+li {
+    list-style: none;
+}
+
+.left {
+    display: flex;
+    justify-content: space-around;
+    width: 50%;
+}
+
+.right p {
+    margin-right: 30px;
+    background-color: #D9D9D9;
+    padding: 10px;
+    border-radius: 20px;
+    width: 100px;
+    text-align: center;
+}
+
+.right p:hover {
+    background-color: red;
+    color: white;
+}
+
+.mavzu {
+    color: #A24949;
+    background-color: #D9D9D9;
+    border-radius: 20px;
+    padding: 20px;
+    font-size: 30px;
+    width: fit-content;
+    display: flex;
+    text-align: center;
+    margin: auto;
+
+}
+
+.mavzu:hover {
+    color: #FFFFFF;
+    background-color: #FF0000;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.card1 {
+    font-size: 15px;
+    height: 500px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
+      background-color: #D9D9D9;
+    border-radius: 20px;
+}
+.card1:hover{
+    background-color: #1400FF;
+    color: white;
+}
+
+img {
+    border-radius: 20px;
+}
+
+.card-text {
+    width: 284px;
+    text-align: center;
+}
+
+
+button{
+    margin-bottom: 30px;
+    border-radius: 20px;
+    width: 50%;
+    color: white;
+    background-color: #00000066;
+}
+button:hover{
+    background-color: #FF0000;
+}
